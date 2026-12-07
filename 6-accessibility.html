@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Accessibility · ALS Visual Library</title>
+<meta name="description" content="Accessibility statement for the ALS Visual Library: what works, what is known to be missing, and what is being fixed.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#101827;--mut:#4b5668;--line:rgba(120,120,160,.22);--blue:#2563eb;--purple:#6d4aff}
+*{box-sizing:border-box}
+body{margin:0;font-family:Outfit,system-ui,-apple-system,Segoe UI,sans-serif;color:var(--ink);line-height:1.65;
+background:radial-gradient(1200px 600px at 10% -10%,#e8ecff 0%,#f7f8ff 45%,#fdf7ff 100%);min-height:100vh}
+.wrap{max-width:760px;margin:0 auto;padding:28px 20px 64px}
+.top{display:flex;align-items:center;gap:12px;margin-bottom:28px}
+.logo{width:38px;height:38px;border-radius:50%;background:linear-gradient(135deg,#5b6cff,#a855f7);color:#fff;
+display:flex;align-items:center;justify-content:center;font-weight:700;text-decoration:none;font-size:16px}
+.top a.home{color:var(--ink);text-decoration:none;font-weight:600}
+.top span.sep{color:var(--mut)}
+h1{font-size:clamp(26px,5vw,36px);line-height:1.2;margin:0 0 8px;letter-spacing:-.02em}
+.sub{color:var(--mut);margin:0 0 26px;font-size:15px}
+.card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px 22px;margin:0 0 18px;
+box-shadow:0 10px 30px rgba(30,30,80,.06)}
+h2{font-size:17px;margin:0 0 10px;letter-spacing:-.01em}
+h3{font-size:14px;margin:18px 0 6px;letter-spacing:.02em}
+p,li{font-size:15px;color:#26303f}
+ul{padding-left:20px;margin:8px 0}
+li{margin-bottom:7px}
+a{color:var(--blue)}
+.kv{display:grid;grid-template-columns:150px 1fr;gap:8px 14px;font-size:15px}
+.kv div:nth-child(odd){color:var(--mut)}
+.note{font-size:13.5px;color:var(--mut)}
+.tag{display:inline-block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#6d4aff;
+border:1px solid rgba(109,74,255,.3);background:rgba(109,74,255,.08);border-radius:999px;padding:3px 10px;margin-bottom:14px}
+footer{margin-top:34px;padding-top:18px;border-top:1px solid var(--line);font-size:13px;color:var(--mut)}
+code{background:#f2f3fa;padding:2px 6px;border-radius:6px;font-size:13.5px}
+@media(max-width:520px){.kv{grid-template-columns:1fr;gap:2px 0} .kv div:nth-child(odd){margin-top:8px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top"><a class="logo" href="/">A</a><a class="home" href="/">ALS Visual Library</a><span class="sep">/</span><span>a11y</span></div>
+  <span class="tag">Accessibility</span>
+  <h1>Accessibility</h1>
+  <p class="sub">Where the site stands against WCAG 2.2 AA, and what is being fixed.</p>
+
+<div class="card">
+  <h2>Our commitment</h2>
+  <p>This site aims to meet the Web Content Accessibility Guidelines (WCAG) 2.2 at Level AA. This statement describes where the site stands today, what is known to be missing, and what is being fixed.</p>
+  <p class="note">Statement date: 7 December 2026. It is reviewed whenever the site changes.</p>
+</div>
+<div class="card">
+  <h2>What works today</h2>
+  <ul>
+    <li>The layout reflows to a 390 pixel phone screen with no horizontal scrolling.</li>
+    <li>Navigation and section controls are real buttons, so they can be reached with a keyboard and announced by screen readers.</li>
+    <li>Text and background colours are chosen for high contrast, and the site respects the operating system's reduced-motion setting.</li>
+    <li>Decorative icons are hidden from screen readers so they are not read out as noise.</li>
+  </ul>
+</div>
+<div class="card">
+  <h2>Known limitations</h2>
+  <ul>
+    <li><strong>Diagrams have no text alternative.</strong> Most of the SVG diagrams and all of the animated canvas figures do not yet carry an accessible name or a written description. This is the biggest barrier on the site and the highest priority fix.</li>
+    <li><strong>Some clickable elements are not reachable by keyboard.</strong> A number of interactive cards are built as clickable containers rather than buttons, so they cannot be operated with Tab and Enter.</li>
+    <li><strong>Small text.</strong> Some labels and captions are set below 12 pixels, which is hard to read for people with low vision.</li>
+    <li><strong>Small touch targets.</strong> Some controls are smaller than the 44 by 44 pixel target recommended for touch screens.</li>
+    <li><strong>Contrast of gradient headings.</strong> Coloured gradient headings are decorative but may fall below contrast requirements in some themes.</li>
+  </ul>
+</div>
+<div class="card">
+  <h2>What we are doing about it</h2>
+  <p>The next revision will add a written description to every diagram, convert clickable containers to real buttons, raise the minimum text size, and enlarge touch targets. Until then, the written text on each section page carries the same content as the diagrams.</p>
+</div>
+<div class="card">
+  <h2>Feedback</h2>
+  <p>If you meet a barrier on this site, please write to <a href="mailto:mostafadarwish010260@gmail.com">mostafadarwish010260@gmail.com</a> with the page and what happened. We aim to reply within five working days.</p>
+</div>
+
+  <footer>© 2026 ALS Visual Library · Version 10.1 · Last updated 7 December 2026 · <a href="/">Home</a> · <a href="about.html">About</a> · <a href="research-team.html">Research team</a> · <a href="accessibility.html">Accessibility</a> · <a href="privacy.html">Privacy</a></footer>
+</div>
+</body>
+</html>
